@@ -8,6 +8,9 @@ Die aktuell verfügbare Version des Tools können Sie im Bereich "[Releases](htt
 Unter bestimmten Umständen kann es zuvor erforderlich sein, die Ausführung der Datei auf Ihrem System zu erlauben. Führen Sie hierzu einen Rechtsklick auf die EXE-Datei durch und öffnen Sie das Eigenschaften-Fenster. Hier müssen Sie im Bereich "Sicherheit" durch Setzen des Hakens "Zulassen" die Ausführung der Anwendung auf Ihrem Windows-Gerät zulassen und die Änderung mit "Übernehmen" bestätigen.
 ![grafik](https://github.com/NikFri94/observation_guid_generataor/assets/139549862/e8809e7c-e53d-4fe7-85f0-db8ccadcd214)
 
+## Fehler melden
+Auftretende Fehler, unerwartetes Verhalten oder fehlende Funktionen bitte unter [https://github.com/NikFri94/observation_guid_generataor/issues](https://github.com/NikFri94/observation_guid_generataor/issues) melden.
+
 # Beobachtungsleitfaden erstellen
 Um einen neuen Beobachtungsleitfaden erstellen zu können, wählen Sie nach dem Start der Anwendung die Option "Datei->Neue Beobachtung" oder nutzen Sie die Tastenkombination Strg+N. Im sich öffnenden Dialogfenster haben Sie nun die Möglichkeit, die von Ihnen gewünschten Optionen zu konfigurieren.
 ![grafik](https://github.com/NikFri94/observation_guid_generataor/assets/139549862/2c4fdf51-b189-4085-9d09-18ed7e796f88)
